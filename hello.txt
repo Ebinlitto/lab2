@@ -1,0 +1,4 @@
+Hello! Welcome to Git.
+
+This is my first Git project.
+I am learning basic Git operations using VS Code.
